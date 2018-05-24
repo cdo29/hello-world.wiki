@@ -6,4 +6,4 @@
 
 `var i = 2;`
 
-[lien vers google](google.fr)
+[lien vers google](table of content)
